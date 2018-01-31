@@ -22,6 +22,6 @@
 | 微信 `App` 支付 | 未完成 | 手机 `App` 支付 | [官方文档](https://pay.weixin.qq.com/wiki/doc/api/app/app.php?chapter=8_1) |
 | 微信 `H5` 支付 | 未完成 | 手机网站支付 | [官方文档](https://pay.weixin.qq.com/wiki/doc/api/H5.php?chapter=15_1) |
 | 微信 `Bar` 支付 | 未完成 | 刷卡支付 | [官方文档](https://pay.weixin.qq.com/wiki/doc/api/micropay.php?chapter=5_1) |
-| 微信 `Scan` 支付 | 未完成 | 转账支付 | [官方文档](https://pay.weixin.qq.com/wiki/doc/api/native.php?chapter=6_1) |
+| 微信 `Scan` 支付 | 未完成 | 扫码支付 | [官方文档](https://pay.weixin.qq.com/wiki/doc/api/native.php?chapter=6_1) |
 | 微信公众号支付 | 未完成 | 公众号支付 | [官方文档](https://pay.weixin.qq.com/wiki/doc/api/jsapi.php?chapter=7_1) |
 | 微信小程序支付 | 未完成 | 小程序支付 | [官方文档](https://pay.weixin.qq.com/wiki/doc/api/wxa/wxa_api.php?chapter=7_3&index=1) |
