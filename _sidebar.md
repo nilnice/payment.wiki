@@ -1,0 +1,5 @@
+1. [Home](https://github.com/nilnice/payment/wiki/Home)
+2. [Installation](https://github.com/nilnice/payment/wiki/Installation)
+3. [Configuration](https://github.com/nilnice/payment/wiki/Configuration)
+4. [Alipay](https://github.com/nilnice/payment/wiki/Alipay)
+5. [Wxpay](https://github.com/nilnice/payment/wiki/Wxpay)
